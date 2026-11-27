@@ -4,7 +4,7 @@ A passionate Software Developer from somaliland 🌍
 <img align="right" alt="Coding" width="350" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif">
 
 ## 🚀 About Me
-🔭 ** I'm currently working on: Software Development
+🔭 **I'm currently working on: Software Development
 🌱 I'm currently learning: React.js, TypeScript, Next.js, and Golang
 👯 I'm looking to collaborate on exciting projects
 💬 Ask me about: Web Development
