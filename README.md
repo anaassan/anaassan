@@ -1,9 +1,9 @@
-Hi 👋, I'm Ana Assan 
+# Hi 👋, I'm Ana Assan 
 A passionate Software Developer from somaliland 🌍
 
 <img align="right" alt="Coding" width="350" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif">
 
-🚀 About Me
+## 🚀 About Me
 🔭 I'm currently working on: Software Development
 🌱 I'm currently learning: React.js, TypeScript, Next.js, and Golang
 👯 I'm looking to collaborate on exciting projects
@@ -16,7 +16,7 @@ A passionate Software Developer from somaliland 🌍
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,go,python,git,github,vscode" />
 </p>
 
-📊 GitHub Overview
+## 📊 GitHub Overview
 
 <p>
 <img src="https://github-readme-stats.vercel.app/api?username=anaassan&show_icons=true&theme=dark" alt="GitHub Stats" />
@@ -30,7 +30,7 @@ A passionate Software Developer from somaliland 🌍
 <img src="https://streak-stats.demolab.com?user=anaassan&theme=dark" alt="GitHub Streak" />
 </p>
 
-🤝 Connect with Me
+### 🤝 Connect with Me
 
 <p align="left">
 <a href="https://linkedin.com/in/YOUR_LINKEDIN">
