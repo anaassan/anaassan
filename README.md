@@ -7,27 +7,7 @@ A Passionate Software Developer from Somaliland 🌍
 
 I am a passionate Software Developer from Somaliland with a strong interest in building innovative, efficient, and user-friendly software solutions. I enjoy exploring new technologies, solving problems through code, and continuously improving my development skills. I am always motivated to learn, grow, and turn creative ideas into practical digital solutions.
 
-🔭 What I'm Currently Working On
 
-I am currently focused on software development, where I work on improving my programming abilities and building practical applications. I enjoy exploring different development approaches and applying my knowledge to create meaningful projects.
-
-🌱 What I'm Currently Learning
-
-I am continuously expanding my technical knowledge by learning modern technologies, including React.js, TypeScript, Next.js, and Golang. My goal is to strengthen my frontend and backend development skills while keeping up with modern software development practices.
-
-👯 Collaboration
-
-I am open to collaborating with other developers on exciting projects, sharing ideas, and contributing to innovative solutions. I believe teamwork, knowledge sharing, and collaboration are important for professional growth and building great software.
-
-💬 Ask Me About
-
-I enjoy discussing web development, programming concepts, and modern software technologies. I am always happy to exchange knowledge, share experiences, and learn from other developers in the tech community.
-
-📫 Contact Me
-
-Feel free to reach out to me through email for professional inquiries, collaboration opportunities, or discussions about software development.
-
-📧 Email: hanahassan5565@gmail.com
 
 ⚡ Fun Fact
 
