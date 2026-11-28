@@ -8,11 +8,11 @@ A passionate Software Developer from Somaliland 🌍
 ---
 
 ### 🚀 About Me
--🔭 **I'm currently working on:** Software Development
--🌱 **I'm currently learning:** React.js, TypeScript, Next.js, and Golang
--💬 **Ask me about:** Web Development
--📫 **How to reach me:** hanahassan5565@gmail.com**
--⚡ **Fun fact:** I love coding and learning new things!
+- 🔭 **I'm currently working on:** Software Development
+- 🌱 **I'm currently learning:** React.js, TypeScript, Next.js, and Golang
+- 💬 **Ask me about:** Web Development
+- 📫 **How to reach me:** hanahassan5565@gmail.com**
+- ⚡ **Fun fact:** I love coding and learning new things!
 
 
 ### 🛠️ Languages and Tools
